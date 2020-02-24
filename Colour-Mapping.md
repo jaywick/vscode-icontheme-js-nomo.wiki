@@ -2,10 +2,10 @@
 Name         | Hex       | ![Color Picker Boxes][1] | Kind
 ---          | ---       | ---                      | ---
 White        | `#f8f8f2` | ![White Color][2]        | index
-Dark blue    | `#6272a4` | ![Dark blue Color][3]    | 
-Cyan         | `#8be9fd` | ![Cyan Color][4]         | 
+Dark blue    | `#6272a4` | ![Dark blue Color][3]    | _proposed: types?_
+Cyan         | `#8be9fd` | ![Cyan Color][4]         | _unused_
 Green        | `#50fa7b` | ![Green Color][5]        | views
-Orange       | `#ffb86c` | ![Orange Color][6]       | 
+Orange       | `#ffb86c` | ![Orange Color][6]       | _proposed: fallback js?_
 Pink         | `#ff79c6` | ![Pink Color][7]         | examples
 Purple       | `#bd93f9` | ![Purple Color][8]       | mock data
 Red          | `#ff5555` | ![Red Color][9]          | tests
